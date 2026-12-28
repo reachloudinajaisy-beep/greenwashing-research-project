@@ -62,7 +62,14 @@ The study highlights the importance of transparent environmental marketing and t
 
 This was a collaborative Bachelor of Commerce research project completed at St. Mary's College (Autonomous), Thoothukudi, under the guidance of Dr. S. Bulomine Regi.
 
-**My contribution:** Add a description of your actual responsibilities in the research, data collection, analysis or report preparation.
+**My contribution: Team Leader
+
+- Led and coordinated the project team throughout the research process.
+- Helped organise research activities and coordinate the completion of project tasks.
+- Coordinated questionnaire-based data collection using Google Forms.
+- Supported the organisation and analysis of collected research data.
+- Contributed to the preparation and completion of the final research report.
+- Coordinated team members to ensure the project was completed within the given timeline.
 
 ## 🛠️ Tools and Methods
 
