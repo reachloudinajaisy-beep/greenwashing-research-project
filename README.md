@@ -62,7 +62,7 @@ The study highlights the importance of transparent environmental marketing and t
 
 This was a collaborative Bachelor of Commerce research project completed at St. Mary's College (Autonomous), Thoothukudi, under the guidance of Dr. S. Bulomine Regi.
 
-**My contribution: Team Leader
+My contribution: Team Leader
 
 - Led and coordinated the project team throughout the research process.
 - Helped organise research activities and coordinate the completion of project tasks.
